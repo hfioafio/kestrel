@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kestrel — logiciels macOS, iOS et navigateur, local d’abord</title>
+<meta name="description" content="Cinquante-deux logiciels écrits pour rester sur la machine : applications macOS natives, extensions de navigateur, applications iOS, outils web et un modèle de langage construit de zéro.">
+<meta name="theme-color" content="#0a0a0c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kestrel — logiciels macOS, iOS et navigateur, local d’abord">
+<meta property="og:description" content="Cinquante-deux logiciels écrits pour rester sur la machine : applications macOS natives, extensions de navigateur, applications iOS, outils web et un modèle de langage construit de zéro.">
+<meta property="og:image" content="https://hfioafio.github.io/kestrel/og.png">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/nova.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="wordmark" href="index.html" aria-label="Kestrel — accueil">
+      <b>Kestrel</b><span>Atelier</span>
+    </a>
+    <nav class="nav__links">
+      <a href="index.html#les-six" class="hide-sm">Les six</a>
+      <a href="index.html#catalogue">Catalogue</a>
+      <a href="index.html#principes" class="hide-sm">Principes</a>
+      <a href="https://github.com/hfioafio" class="is-gold">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="wrap hero__in">
+      <div class="hero__head">
+        <p class="eyebrow rv">Kestrel — atelier logiciel</p>
+        <h1 class="display rv" data-delay="80">Le logiciel qui <em>reste</em> chez vous.</h1>
+        <div class="hero__meta rv" data-delay="160">
+          <p class="lede">
+            52 projets : 15 applications macOS natives,
+            15 extensions de navigateur, 6 applications iOS,
+            des outils web — et un modèle de langage écrit de zéro.
+            Local d’abord, sans télémétrie, sans compte à créer.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="#les-six">Les six <span class="btn__arrow">→</span></a>
+            <a class="btn" href="https://hfioafio.github.io/Aria-Downloads/">Télécharger Aria</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="dock">
+      <div class="wrap"><div class="dock__in">
+      <a class="dock__item rv" data-delay="60" href="p/aria/index.html">
+        <span class="plate plate--dock " style="--tint:#8FA6C445">
+          <img src="assets/icons/aria.png" alt="" width="96" height="96" loading="lazy" decoding="async">
+        </span>
+        <span class="dock__label"><b>Aria</b><span>Dictée vocale et transcription</span></span>
+      </a>
+      <a class="dock__item rv" data-delay="115" href="p/nova/index.html">
+        <span class="plate plate--dock " style="--tint:#4FD08A45">
+          <img src="assets/icons/nova.png" alt="" width="96" height="96" loading="lazy" decoding="async">
+        </span>
+        <span class="dock__label"><b>Nova</b><span>Lanceur et recherche pour macOS</span></span>
+      </a>
+      <a class="dock__item rv" data-delay="170" href="p/vigil/index.html">
+        <span class="plate plate--dock " style="--tint:#3B82F645">
+          <img src="assets/icons/vigil.png" alt="" width="96" height="96" loading="lazy" decoding="async">
+        </span>
+        <span class="dock__label"><b>Vigil</b><span>Diagnostic et entretien macOS</span></span>
+      </a>
+      <a class="dock__item rv" data-delay="225" href="p/aegisguard/index.html">
+        <span class="plate plate--dock plate--light" style="--tint:#6E8BFF45">
+          <img src="assets/icons/aegisguard.png" alt="" width="96" height="96" loading="lazy" decoding="async">
+        </span>
+        <span class="dock__label"><b>AegisGuard</b><span>Blocage de publicités et de traqueurs</span></span>
+      </a>
+      <a class="dock__item rv" data-delay="280" href="p/shotly/index.html">
+        <span class="plate plate--dock " style="--tint:#C05CC045">
+          <img src="assets/icons/shotly.png" alt="" width="96" height="96" loading="lazy" decoding="async">
+        </span>
+        <span class="dock__label"><b>Shotly</b><span>Capture d’écran et partage chiffré</span></span>
+      </a>
+      <a class="dock__item rv" data-delay="335" href="p/aster/index.html">
+        <span class="plate plate--dock " style="--tint:#D9A44145">
+          <img src="assets/icons/aster.png" alt="" width="96" height="96" loading="lazy" decoding="async">
+        </span>
+        <span class="dock__label"><b>Aster</b><span>Un modèle de langage, entièrement de zéro</span></span>
+      </a></div></div>
+    </div>
+  </section>
+
+  <section class="figures">
+    <div class="wrap">
+      <div class="figures__grid">
+        <div class="figure rv"><b>52</b><span>dépôts avec du code, tous écrits ici</span></div>
+        <div class="figure rv" data-delay="70"><b>10,0<i>Mo</i></b><span>de code source, Swift en tête</span></div>
+        <div class="figure rv" data-delay="140"><b>4</b><span>plateformes : macOS, iOS, Chrome, le web</span></div>
+        <div class="figure rv" data-delay="210"><b>0</b><span>point de télémétrie, dans aucun projet</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="les-six">
+    <div class="wrap">
+      <div class="work__head">
+        <div class="rv">
+          <p class="eyebrow">Sélection</p>
+          <h2 class="section-title" style="margin-top:.6rem">Les six<br>qui comptent.</h2>
+        </div>
+        <p class="lede rv" data-delay="80" style="max-width:38ch">
+          Les projets les plus aboutis, ceux qui tournent tous les jours sur la machine
+          où ils ont été écrits. Chacun a sa fiche détaillée.
+        </p>
+      </div>
+      
+    <article class="piece" id="aria">
+      <div class="piece__grid">
+        <div class="piece__aside rv">
+          <div class="plate " style="--tint:#8FA6C440">
+            <img src="assets/icons/aria.png" alt="Icône de Aria" width="140" height="140" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <p class="piece__index">01 — 2.51.0</p>
+            <h3 class="piece__name">Aria</h3>
+            <p class="piece__kicker">Dictée vocale et transcription</p>
+          </div>
+          <div class="tagset"><span class="tag">macOS</span><span class="tag">Apple Silicon &amp; Intel</span><span class="tag">Electron</span><span class="tag">React</span><span class="tag">TypeScript</span></div>
+        </div>
+        <div class="rv" data-delay="90">
+          <p class="piece__claim">Votre voix ne quitte pas le Mac.</p>
+          <p class="piece__lede">Maintenez la touche ⌘ droite, parlez, relâchez. Le texte arrive dans l’application ouverte — Mail, Notes, Slack, un navigateur. Hors ligne si vous le voulez.</p>
+          <div class="proof"><div><b>2.51.0</b><span>version publiée</span></div><div><b>11</b><span>moteurs de transcription</span></div><div><b>0</b><span>compte à créer</span></div></div>
+          <div class="piece__links">
+            <a class="btn" href="p/aria/index.html">La fiche complète <span class="btn__arrow">→</span></a>
+            <a class="btn btn--solid" href="https://hfioafio.github.io/Aria-Downloads/">Télécharger <span class="btn__arrow">↓</span></a>
+          </div>
+          <p class="avail">Téléchargement public — Apple Silicon et Intel, gratuit.</p>
+        </div>
+      </div>
+    </article>
+    <article class="piece" id="nova">
+      <div class="piece__grid">
+        <div class="piece__aside rv">
+          <div class="plate " style="--tint:#4FD08A40">
+            <img src="assets/icons/nova.png" alt="Icône de Nova" width="140" height="140" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <p class="piece__index">02 — 0.13.0</p>
+            <h3 class="piece__name">Nova</h3>
+            <p class="piece__kicker">Lanceur et recherche pour macOS</p>
+          </div>
+          <div class="tagset"><span class="tag">macOS</span><span class="tag">Universal (Apple Silicon + Intel)</span><span class="tag">Swift</span><span class="tag">AppKit</span><span class="tag">zéro dépendance</span></div>
+        </div>
+        <div class="rv" data-delay="90">
+          <p class="piece__claim">Spotlight indexe tout. Nova n’indexe que ce que vous lui montrez.</p>
+          <p class="piece__lede">Une alternative à Spotlight écrite uniquement en Swift et AppKit. Pas d’Electron, pas de runtime JavaScript, aucune dépendance tierce, aucun service distant pour la recherche locale.</p>
+          <div class="proof"><div><b>0</b><span>dépendance tierce</span></div><div><b>29</b><span>pages de Réglages atteintes directement</span></div><div><b>0,013 ms</b><span>coup de touche sans résultat</span></div></div>
+          <div class="piece__links">
+            <a class="btn" href="p/nova/index.html">La fiche complète <span class="btn__arrow">→</span></a>
+            
+          </div>
+          <p class="avail">Version 0.13.0. Sortie universelle et notarisation en préparation ; dépôt privé.</p>
+        </div>
+      </div>
+    </article>
+    <article class="piece" id="vigil">
+      <div class="piece__grid">
+        <div class="piece__aside rv">
+          <div class="plate " style="--tint:#3B82F640">
+            <img src="assets/icons/vigil.png" alt="Icône de Vigil" width="140" height="140" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <p class="piece__index">03 — 1.0</p>
+            <h3 class="piece__name">Vigil</h3>
+            <p class="piece__kicker">Diagnostic et entretien macOS</p>
+          </div>
+          <div class="tagset"><span class="tag">macOS</span><span class="tag">Apple Silicon</span><span class="tag">Swift 6</span><span class="tag">SwiftUI</span><span class="tag">zéro dépendance</span></div>
+        </div>
+        <div class="rv" data-delay="90">
+          <p class="piece__claim">macOS donne trois réponses à « combien reste-t-il ? ». Vigil donne la vraie.</p>
+          <p class="piece__lede">Une seule application pour surveiller le matériel, cartographier le disque, récupérer de l’espace, désinstaller proprement et auditer la sécurité. Toutes les mesures viennent du noyau : Mach, IOKit, sysctl.</p>
+          <div class="proof"><div><b>52</b><span>sondes thermiques lues en 60 ms</span></div><div><b>62 000</b><span>fichiers analysés par seconde</span></div><div><b>12</b><span>familles de menaces documentées</span></div></div>
+          <div class="piece__links">
+            <a class="btn" href="p/vigil/index.html">La fiche complète <span class="btn__arrow">→</span></a>
+            
+          </div>
+          <p class="avail">Build local signé ad hoc. Distribution en préparation ; dépôt privé.</p>
+        </div>
+      </div>
+    </article>
+    <article class="piece" id="aegisguard">
+      <div class="piece__grid">
+        <div class="piece__aside rv">
+          <div class="plate plate--light" style="--tint:#6E8BFF40">
+            <img src="assets/icons/aegisguard.png" alt="Icône de AegisGuard" width="140" height="140" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <p class="piece__index">04 — 20.3</p>
+            <h3 class="piece__name">AegisGuard</h3>
+            <p class="piece__kicker">Blocage de publicités et de traqueurs</p>
+          </div>
+          <div class="tagset"><span class="tag">Chrome</span><span class="tag">Edge</span><span class="tag">Brave</span><span class="tag">Manifest V3</span><span class="tag">JavaScript</span><span class="tag">Declarative Net Request</span></div>
+        </div>
+        <div class="rv" data-delay="90">
+          <p class="piece__claim">11 176 règles. Aucune métrique inventée.</p>
+          <p class="piece__lede">Un bloqueur local-first pour Chrome MV3, construit autour d’une idée simple : un score de blocage ne justifie jamais de casser une recherche, une réponse, un commentaire, une connexion ou un paiement.</p>
+          <div class="proof"><div><b>11 176</b><span>règles statiques empaquetées</span></div><div><b>546</b><span>règles de déblocage</span></div><div><b>0</b><span>point de télémétrie</span></div></div>
+          <div class="piece__links">
+            <a class="btn" href="p/aegisguard/index.html">La fiche complète <span class="btn__arrow">→</span></a>
+            
+          </div>
+          <p class="avail">Empaquetée et testée, pas encore publiée sur le Chrome Web Store ; dépôt privé.</p>
+        </div>
+      </div>
+    </article>
+    <article class="piece" id="shotly">
+      <div class="piece__grid">
+        <div class="piece__aside rv">
+          <div class="plate " style="--tint:#C05CC040">
+            <img src="assets/icons/shotly.png" alt="Icône de Shotly" width="140" height="140" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <p class="piece__index">05 — 1.0</p>
+            <h3 class="piece__name">Shotly</h3>
+            <p class="piece__kicker">Capture d’écran et partage chiffré</p>
+          </div>
+          <div class="tagset"><span class="tag">macOS</span><span class="tag">barre de menus</span><span class="tag">Swift</span><span class="tag">Vision</span><span class="tag">WebCrypto</span></div>
+        </div>
+        <div class="rv" data-delay="90">
+          <p class="piece__claim">Le lien contient la clé. Le serveur ne la reçoit jamais.</p>
+          <p class="piece__lede">Capture de zone avec loupe et aimantation aux fenêtres, capture à défilement qui s’arrête toute seule, éditeur à quinze outils, OCR sur l’appareil dans 24 langues. Et un partage où le serveur ne voit rien.</p>
+          <div class="proof"><div><b>AES-256-GCM</b><span>chiffrement du partage</span></div><div><b>15</b><span>outils d’édition</span></div><div><b>24</b><span>langues reconnues hors ligne</span></div></div>
+          <div class="piece__links">
+            <a class="btn" href="p/shotly/index.html">La fiche complète <span class="btn__arrow">→</span></a>
+            
+          </div>
+          <p class="avail">Installée et utilisée quotidiennement. Distribution en préparation ; dépôt privé.</p>
+        </div>
+      </div>
+    </article>
+    <article class="piece" id="aster">
+      <div class="piece__grid">
+        <div class="piece__aside rv">
+          <div class="plate " style="--tint:#D9A44140">
+            <img src="assets/icons/aster.png" alt="Icône de Aster" width="140" height="140" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <p class="piece__index">06 — Native</p>
+            <h3 class="piece__name">Aster</h3>
+            <p class="piece__kicker">Un modèle de langage, entièrement de zéro</p>
+          </div>
+          <div class="tagset"><span class="tag">Apple Silicon (MPS)</span><span class="tag">CUDA</span><span class="tag">CPU</span><span class="tag">Python</span><span class="tag">PyTorch</span></div>
+        </div>
+        <div class="rv" data-delay="90">
+          <p class="piece__claim">Authentique, et minuscule. Les deux sont écrits noir sur blanc.</p>
+          <p class="piece__lede">Tokenizer BPE appris sur le corpus du projet, 7 868 672 paramètres initialisés au hasard, pré-entraînés localement sur un Apple M1. Aucun poids Llama, Qwen, Claude ou GPT n’entre dans le checkpoint.</p>
+          <div class="proof"><div><b>7 868 672</b><span>paramètres</span></div><div><b>≈ 8 M</b><span>tokens de pré-entraînement</span></div><div><b>M1</b><span>machine d’entraînement</span></div></div>
+          <div class="piece__links">
+            <a class="btn" href="p/aster/index.html">La fiche complète <span class="btn__arrow">→</span></a>
+            
+          </div>
+          <p class="avail">Poids, pipeline et interface web réunis dans un dépôt privé.</p>
+        </div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section class="cat" id="catalogue">
+    <div class="wrap">
+      <div class="work__head">
+        <div class="rv">
+          <p class="eyebrow">Catalogue</p>
+          <h2 class="section-title" style="margin-top:.6rem">Tout le reste.</h2>
+        </div>
+        <p class="lede rv" data-delay="80" style="max-width:38ch">
+          <span data-count>52</span> projets, du bloqueur de publicités
+          à la carte des points relais. Filtrez par plateforme.
+        </p>
+      </div>
+      <div class="filters rv" data-filters><button type="button" data-filter="all" aria-pressed="true">Tout</button><button type="button" data-filter="mac" aria-pressed="false">Applications macOS</button><button type="button" data-filter="ext" aria-pressed="false">Extensions de navigateur</button><button type="button" data-filter="ai" aria-pressed="false">IA, données et automatisation</button><button type="button" data-filter="ios" aria-pressed="false">Applications iOS</button><button type="button" data-filter="web" aria-pressed="false">Web et sites</button></div>
+      <div class="grid rv" data-delay="60">
+      <a class="card" data-cat="mac" href="p/aria/index.html">
+        <span class="card__top">
+          <span class="card__name">Aria</span>
+          <span class="card__star">Phare</span>
+        </span>
+        <span class="card__tag">Dictée vocale système et transcription de fichiers, avec modèles locaux ou votre propre clé API.</span>
+        <span class="card__foot">
+          <span class="card__lang">TypeScript</span>
+          <span class="card__size">956 ko</span>
+        </span>
+      </a>
+      <a class="card" data-cat="mac" href="p/nova/index.html">
+        <span class="card__top">
+          <span class="card__name">Nova</span>
+          <span class="card__star">Phare</span>
+        </span>
+        <span class="card__tag">Lanceur et moteur de recherche, alternative à Spotlight. Swift et AppKit, aucune dépendance.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">604 ko</span>
+        </span>
+      </a>
+      <a class="card" data-cat="mac" href="p/shotly/index.html">
+        <span class="card__top">
+          <span class="card__name">Shotly</span>
+          <span class="card__star">Phare</span>
+        </span>
+        <span class="card__tag">Capture d’écran en barre de menus, éditeur à 15 outils, OCR local et partage chiffré de bout en bout.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">437 ko</span>
+        </span>
+      </a>
+      <a class="card" data-cat="mac" href="p/vigil/index.html">
+        <span class="card__top">
+          <span class="card__name">Vigil</span>
+          <span class="card__star">Phare</span>
+        </span>
+        <span class="card__tag">Suite de diagnostic et d’entretien : matériel, disque, réseau, sécurité. Tout vient du noyau.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">812 ko</span>
+        </span>
+      </a>
+      <a class="card" data-cat="ext" href="p/aegisguard/index.html">
+        <span class="card__top">
+          <span class="card__name">AegisGuard</span>
+          <span class="card__star">Phare</span>
+        </span>
+        <span class="card__tag">Bloqueur de publicités et de traqueurs MV3, local-first, 11 176 règles empaquetées.</span>
+        <span class="card__foot">
+          <span class="card__lang">JavaScript</span>
+          <span class="card__size">120 ko</span>
+        </span>
+      </a>
+      <a class="card" data-cat="ai" href="p/aster/index.html">
+        <span class="card__top">
+          <span class="card__name">Aster</span>
+          <span class="card__star">Phare</span>
+        </span>
+        <span class="card__tag">Modèle de langage construit de zéro : tokenizer BPE, Transformer causal de 7,8 M de paramètres, pré-entraîné sur M1.</span>
+        <span class="card__foot">
+          <span class="card__lang">Python</span>
+          <span class="card__size">182 ko</span>
+        </span>
+      </a>
+      <div class="card card--static" data-cat="mac">
+        <span class="card__top">
+          <span class="card__name">AmberShift</span>
+          
+        </span>
+        <span class="card__tag">Diagnostic de batterie dans l’esprit de coconutBattery, avec relevé des accessoires Bluetooth appairés.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">788 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="mac">
+        <span class="card__top">
+          <span class="card__name">Atelier Documents</span>
+          
+        </span>
+        <span class="card__tag">Édition locale de PDF, Word, Excel et PowerPoint. Une modification est refusée si la fidélité n’est pas garantie.</span>
+        <span class="card__foot">
+          <span class="card__lang">Python</span>
+          <span class="card__size">505 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="mac">
+        <span class="card__top">
+          <span class="card__name">Auralis</span>
+          
+        </span>
+        <span class="card__tag">Monorepo mêlant crates Rust et applications JavaScript autour d’un noyau Swift.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">236 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="mac">
+        <span class="card__top">
+          <span class="card__name">Cadence</span>
+          
+        </span>
+        <span class="card__tag">Minuterie de concentration en barre de menus, hors ligne, qui indique le niveau de preuve de chaque fonction.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">468 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="mac">
+        <span class="card__top">
+          <span class="card__name">Calcora</span>
+          
+        </span>
+        <span class="card__tag">Calculatrice native, rapide, sans aucune dépendance externe.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">30 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="mac">
+        <span class="card__top">
+          <span class="card__name">Calculatrice</span>
+          
+        </span>
+        <span class="card__tag">Calculatrice SwiftUI : modes scientifique, programmeur et convertisseur.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">121 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="mac">
+        <span class="card__top">
+          <span class="card__name">Clarity Coach</span>
+          
+        </span>
+        <span class="card__tag">Préparation et coaching d’entretien d’embauche en temps réel, entièrement local.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">136 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="mac">
+        <span class="card__top">
+          <span class="card__name">GhostStrip</span>
+          
+        </span>
+        <span class="card__tag">Nettoyage local des métadonnées de fichiers, en application native.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">51 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="mac">
+        <span class="card__top">
+          <span class="card__name">PitchPilot</span>
+          
+        </span>
+        <span class="card__tag">Mini-CRM commercial hors ligne : revenu pondéré, pipeline en 7 étapes, file quotidienne de relances.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">77 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="mac">
+        <span class="card__top">
+          <span class="card__name">ShotForge</span>
+          
+        </span>
+        <span class="card__tag">Embellisseur de captures d’écran, calqué sur le flux rapide de Shottr.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">18 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="mac">
+        <span class="card__top">
+          <span class="card__name">Veil</span>
+          
+        </span>
+        <span class="card__tag">Copie nettoyée de n’importe quel fichier : détection des métadonnées, réécriture locale, vérification avant/après.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">184 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ext">
+        <span class="card__top">
+          <span class="card__name">BlocAd</span>
+          
+        </span>
+        <span class="card__tag">Petit bloqueur de publicités expérimental pour Chrome.</span>
+        <span class="card__foot">
+          <span class="card__lang">Python</span>
+          <span class="card__size">27 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ext">
+        <span class="card__top">
+          <span class="card__name">Busy Euclid</span>
+          
+        </span>
+        <span class="card__tag">Petite extension expérimentale, issue d’une session Antigravity.</span>
+        <span class="card__foot">
+          <span class="card__lang">JavaScript</span>
+          <span class="card__size">125 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ext">
+        <span class="card__top">
+          <span class="card__name">CleanFeed Shield</span>
+          
+        </span>
+        <span class="card__tag">Analyse et masque localement les médias explicites sur X, sans envoyer aucune image à un serveur.</span>
+        <span class="card__foot">
+          <span class="card__lang">CSS</span>
+          <span class="card__size">13 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ext">
+        <span class="card__top">
+          <span class="card__name">Dark Premium</span>
+          
+        </span>
+        <span class="card__tag">Mode sombre pensé pour l’e-commerce, respectueux des thèmes natifs.</span>
+        <span class="card__foot">
+          <span class="card__lang">JavaScript</span>
+          <span class="card__size">26 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ext">
+        <span class="card__top">
+          <span class="card__name">GrokBlock</span>
+          
+        </span>
+        <span class="card__tag">Blocage des publicités, traqueurs, malwares et nuisances.</span>
+        <span class="card__foot">
+          <span class="card__lang">JavaScript</span>
+          <span class="card__size">114 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ext">
+        <span class="card__top">
+          <span class="card__name">Nébula</span>
+          
+        </span>
+        <span class="card__tag">Suspend les onglets inactifs avec chrome.tabs.discard() ; l’onglet reste à sa place et ne devient jamais une URL propriétaire.</span>
+        <span class="card__foot">
+          <span class="card__lang">JavaScript</span>
+          <span class="card__size">200 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ext">
+        <span class="card__top">
+          <span class="card__name">Nocturne</span>
+          
+        </span>
+        <span class="card__tag">Mode sombre qui ne s’active que sur les sites n’ayant pas déjà le leur, sans jamais inverser les images.</span>
+        <span class="card__foot">
+          <span class="card__lang">JavaScript</span>
+          <span class="card__size">74 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ext">
+        <span class="card__top">
+          <span class="card__name">RAM Liberator</span>
+          
+        </span>
+        <span class="card__tag">Décharge et restaure les onglets inactifs pour réduire la pression mémoire.</span>
+        <span class="card__foot">
+          <span class="card__lang">JavaScript</span>
+          <span class="card__size">81 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ext">
+        <span class="card__top">
+          <span class="card__name">SonicShield</span>
+          
+        </span>
+        <span class="card__tag">Ferme le chat des lives YouTube et amplifie l’audio de l’onglet, avec égaliseur.</span>
+        <span class="card__foot">
+          <span class="card__lang">JavaScript</span>
+          <span class="card__size">34 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ext">
+        <span class="card__top">
+          <span class="card__name">Tab Suspender</span>
+          
+        </span>
+        <span class="card__tag">Suspension d’onglets qui conserve le logo du site et la position de lecture des vidéos.</span>
+        <span class="card__foot">
+          <span class="card__lang">JavaScript</span>
+          <span class="card__size">198 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ext">
+        <span class="card__top">
+          <span class="card__name">VideoSpeed</span>
+          
+        </span>
+        <span class="card__tag">Vitesse de lecture de toutes les vidéos : raccourcis, préréglages et boucle A/B.</span>
+        <span class="card__foot">
+          <span class="card__lang">JavaScript</span>
+          <span class="card__size">107 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ext">
+        <span class="card__top">
+          <span class="card__name">VoiceBoost</span>
+          
+        </span>
+        <span class="card__tag">Amplification audio pour Safari : extension web, application native et scripts d’installation.</span>
+        <span class="card__foot">
+          <span class="card__lang">JavaScript</span>
+          <span class="card__size">97 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ext">
+        <span class="card__top">
+          <span class="card__name">Volume Booster</span>
+          
+        </span>
+        <span class="card__tag">Amplification jusqu’à 1000 % avec Smart Boost, Voice Booster et protection des pics. Aucun setInterval dans le moteur.</span>
+        <span class="card__foot">
+          <span class="card__lang">JavaScript</span>
+          <span class="card__size">125 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ext">
+        <span class="card__top">
+          <span class="card__name">YT Chat &amp; Audio</span>
+          
+        </span>
+        <span class="card__tag">Deux fonctions indépendantes : masquer le chat YouTube, booster le volume sur n’importe quel site.</span>
+        <span class="card__foot">
+          <span class="card__lang">JavaScript</span>
+          <span class="card__size">19 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ai">
+        <span class="card__top">
+          <span class="card__name">AutoCash</span>
+          
+        </span>
+        <span class="card__tag">Génération et qualification de pistes commerciales, locale et sans coût.</span>
+        <span class="card__foot">
+          <span class="card__lang">TypeScript</span>
+          <span class="card__size">121 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ai">
+        <span class="card__top">
+          <span class="card__name">Candidature Safe</span>
+          
+        </span>
+        <span class="card__tag">Assistance aux candidatures de stage, local-first, avec extension Chrome MV3 et tableau de bord.</span>
+        <span class="card__foot">
+          <span class="card__lang">TypeScript</span>
+          <span class="card__size">348 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ai">
+        <span class="card__top">
+          <span class="card__name">Harnais actions</span>
+          
+        </span>
+        <span class="card__tag">Forward-test d’un pipeline multi-agents sur le S&amp;P 500. Papier uniquement, jamais d’ordre réel.</span>
+        <span class="card__foot">
+          <span class="card__lang">Python</span>
+          <span class="card__size">221 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ai">
+        <span class="card__top">
+          <span class="card__name">Neurone</span>
+          
+        </span>
+        <span class="card__tag">Flux vertical de culture générale dont l’algorithme optimise la rétention, pas le temps passé. 177 notions, ordonnanceur SM-2.</span>
+        <span class="card__foot">
+          <span class="card__lang">JavaScript</span>
+          <span class="card__size">379 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ai">
+        <span class="card__top">
+          <span class="card__name">RecallGuard</span>
+          
+        </span>
+        <span class="card__tag">App Shopify qui compare les codes-barres d’une boutique au jeu officiel des rappels produits français.</span>
+        <span class="card__foot">
+          <span class="card__lang">TypeScript</span>
+          <span class="card__size">103 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ai">
+        <span class="card__top">
+          <span class="card__name">RelaisMap</span>
+          
+        </span>
+        <span class="card__tag">Tous les points relais, consignes et dépôts de colis de France sur une carte. Sources réelles étiquetées, jamais mélangées.</span>
+        <span class="card__foot">
+          <span class="card__lang">TypeScript</span>
+          <span class="card__size">335 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ai">
+        <span class="card__top">
+          <span class="card__name">Sandbox</span>
+          
+        </span>
+        <span class="card__tag">Espace de travail d’expérimentation TypeScript.</span>
+        <span class="card__foot">
+          <span class="card__lang">TypeScript</span>
+          <span class="card__size">111 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ai">
+        <span class="card__top">
+          <span class="card__name">Stardea Voice</span>
+          
+        </span>
+        <span class="card__tag">Agent vocal pour qualifier un standard téléphonique et obtenir un mail ou un créneau.</span>
+        <span class="card__foot">
+          <span class="card__lang">Python</span>
+          <span class="card__size">50 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ios">
+        <span class="card__top">
+          <span class="card__name">Awake</span>
+          
+        </span>
+        <span class="card__tag">Compteur de pas qui découpe les journées au réveil et au coucher, pas à minuit. SwiftUI, HealthKit, SwiftData.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">309 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ios">
+        <span class="card__top">
+          <span class="card__name">EssencePrix</span>
+          
+        </span>
+        <span class="card__tag">Suivi des prix des carburants.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">43 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ios">
+        <span class="card__top">
+          <span class="card__name">NeonShift</span>
+          
+        </span>
+        <span class="card__tag">Jeu SwiftUI + SpriteKit conçu pour une boucle instantanée et infinie.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">21 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ios">
+        <span class="card__top">
+          <span class="card__name">ORBIX</span>
+          
+        </span>
+        <span class="card__tag">Jeu à un doigt, ascension infinie. SpriteKit, plus une version web.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">166 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ios">
+        <span class="card__top">
+          <span class="card__name">Podomètre</span>
+          
+        </span>
+        <span class="card__tag">Comptage des pas, première version.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">43 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="ios">
+        <span class="card__top">
+          <span class="card__name">RadarAlert</span>
+          
+        </span>
+        <span class="card__tag">Alerte radars avec suivi de vitesse, trajets et intégration CarPlay.</span>
+        <span class="card__foot">
+          <span class="card__lang">Swift</span>
+          <span class="card__size">148 ko</span>
+        </span>
+      </div>
+      <a class="card" data-cat="web" href="https://hfioafio.github.io/Aria-Downloads/">
+        <span class="card__top">
+          <span class="card__name">Aria Downloads</span>
+          
+        </span>
+        <span class="card__tag">Dépôt public des binaires signés d’Aria, de leurs empreintes SHA-256 et du manifeste de mise à jour.</span>
+        <span class="card__foot">
+          <span class="card__lang">Web</span>
+          
+        </span>
+      </a>
+      <div class="card card--static" data-cat="web">
+        <span class="card__top">
+          <span class="card__name">Contexte</span>
+          
+        </span>
+        <span class="card__tag">Le dépôt qui ne contient aucun code : ce qu’il faut savoir pour reprendre le travail, quel que soit l’outil.</span>
+        <span class="card__foot">
+          <span class="card__lang">Shell</span>
+          <span class="card__size">2 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="web">
+        <span class="card__top">
+          <span class="card__name">EA Pharma</span>
+          
+        </span>
+        <span class="card__tag">Site corporate et catalogue STARDEA.</span>
+        <span class="card__foot">
+          <span class="card__lang">HTML</span>
+          <span class="card__size">134 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="web">
+        <span class="card__top">
+          <span class="card__name">Manouelides</span>
+          
+        </span>
+        <span class="card__tag">Site vitrine d’un grossiste en fruits et légumes du MIN des Arnavaux, à Marseille, depuis 1920.</span>
+        <span class="card__foot">
+          <span class="card__lang">HTML</span>
+          <span class="card__size">93 ko</span>
+        </span>
+      </div>
+      <a class="card" data-cat="web" href="https://hfioafio.github.io/">
+        <span class="card__top">
+          <span class="card__name">Outilo</span>
+          
+        </span>
+        <span class="card__tag">Collection d’outils web gratuits, traités dans le navigateur quand c’est techniquement possible.</span>
+        <span class="card__foot">
+          <span class="card__lang">HTML</span>
+          <span class="card__size">203 ko</span>
+        </span>
+      </a>
+      <div class="card card--static" data-cat="web">
+        <span class="card__top">
+          <span class="card__name">Oyla</span>
+          
+        </span>
+        <span class="card__tag">Page d’atterrissage pour une bijouterie artisanale. Vite, Express, GSAP et ScrollTrigger.</span>
+        <span class="card__foot">
+          <span class="card__lang">JavaScript</span>
+          <span class="card__size">27 ko</span>
+        </span>
+      </div>
+      <div class="card card--static" data-cat="web">
+        <span class="card__top">
+          <span class="card__name">Sambo La Ciotat</span>
+          
+        </span>
+        <span class="card__tag">Site du club de sambo de La Ciotat.</span>
+        <span class="card__foot">
+          <span class="card__lang">HTML</span>
+          <span class="card__size">145 ko</span>
+        </span>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="creed" id="principes">
+    <div class="wrap">
+      <p class="eyebrow rv">Principes</p>
+      <h2 class="section-title rv" data-delay="60" style="margin-top:.7rem;max-width:16ch">
+        Quatre règles, tenues sur cinquante projets.
+      </h2>
+      <div class="creed__grid">
+      <div class="creed__item rv" data-delay="0">
+        <h3>Rien ne sort sans une raison</h3>
+        <p>La règle par défaut est locale. Quand une fonction a besoin du réseau — un modèle de transcription distant, une carte, une recherche web — c’est une décision explicite, annoncée, et presque toujours facultative. Nova a refusé la conversion de devises pour cette seule raison : ç’aurait été son premier appel à un serveur.</p>
+      </div>
+      <div class="creed__item rv" data-delay="70">
+        <h3>Pas de métriques inventées</h3>
+        <p>AegisGuard n’affiche ni RAM économisée, ni bande passante préservée : ces chiffres sont les plus vendeurs et les moins vérifiables d’un bloqueur. Aster écrit dans son propre README qu’il est « authentique mais minuscule ». Ce qui n’est pas mesuré n’est pas affiché.</p>
+      </div>
+      <div class="creed__item rv" data-delay="140">
+        <h3>La dépendance qu’on n’ajoute pas</h3>
+        <p>Nova et Vigil sont écrits en Swift pur, sans une seule bibliothèque tierce. Ce n’est pas une coquetterie : un lanceur qui embarque un runtime JavaScript perd exactement ce sur quoi il prétend concurrencer les autres.</p>
+      </div>
+      <div class="creed__item rv" data-delay="210">
+        <h3>Vérifié, ou dit comme tel</h3>
+        <p>Un test qui passe n’est pas une preuve. Les seuils de la Sentinelle de Vigil sont validés sur dix scénarios construits, dont les quatre faux positifs classiques. Le coût du modèle embarqué de Nova a été mesuré en compilant deux binaires, l’un avec le framework et l’autre sans. Ce qui n’a pas été vérifié est écrit comme non vérifié.</p>
+      </div></div>
+    </div>
+  </section>
+</main>
+
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div class="foot__brand">
+        <a class="wordmark" href="index.html"><b>Kestrel</b><span>Atelier</span></a>
+        <p class="small" style="margin:1.1rem 0 0;max-width:34ch">
+          Applications macOS et extensions de navigateur. Local d’abord, sans pistage.
+        </p>
+      </div>
+      <div><h4>Les six</h4><ul><li><a href="p/aria/index.html">Aria</a></li><li><a href="p/nova/index.html">Nova</a></li><li><a href="p/vigil/index.html">Vigil</a></li><li><a href="p/aegisguard/index.html">AegisGuard</a></li><li><a href="p/shotly/index.html">Shotly</a></li><li><a href="p/aster/index.html">Aster</a></li></ul></div>
+      <div><h4>Ailleurs</h4><ul><li><a href="https://github.com/hfioafio">GitHub</a></li><li><a href="https://hfioafio.github.io/Aria-Downloads/">Télécharger Aria</a></li><li><a href="https://hfioafio.github.io/">Outilo</a></li><li><a href="index.html#catalogue">Tout le catalogue</a></li></ul></div>
+    </div>
+    <div class="foot__bottom">
+      <p>© 2026 Kestrel. Code source privé sauf mention contraire.</p>
+      <p>Écrit à la main. Aucun script d’analyse sur cette page.</p>
+    </div>
+  </div>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>

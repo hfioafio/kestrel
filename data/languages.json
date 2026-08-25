@@ -1,0 +1,270 @@
+{
+ "Aria": {
+  "TypeScript": 649675,
+  "CSS": 106180,
+  "JavaScript": 89379,
+  "HTML": 60425,
+  "Shell": 21153,
+  "Swift": 19453,
+  "C": 5656,
+  "Python": 4328
+ },
+ "contexte-projets": {
+  "Shell": 1765
+ },
+ "screenshot": {
+  "Swift": 431259,
+  "Shell": 5788
+ },
+ "sambo-la-ciotat": {
+  "HTML": 84983,
+  "Python": 42724,
+  "CSS": 14654,
+  "JavaScript": 2977
+ },
+ "concurrent-spotlight-dev": {
+  "Swift": 264283,
+  "Shell": 5537
+ },
+ "jeu-iphone": {
+  "Swift": 108261,
+  "HTML": 49980,
+  "Python": 3314,
+  "Shell": 1983,
+  "JavaScript": 1962
+ },
+ "culture-g": {
+  "JavaScript": 339226,
+  "CSS": 26157,
+  "HTML": 13815
+ },
+ "Awake": {
+  "Swift": 309170
+ },
+ "recallguard-fr": {
+  "TypeScript": 94167,
+  "CSS": 6087,
+  "JavaScript": 2333,
+  "Liquid": 287
+ },
+ "pitchpilot": {
+  "Makefile": 436152,
+  "Swift": 76124,
+  "Shell": 984
+ },
+ "veil": {
+  "Swift": 180574,
+  "Shell": 3349
+ },
+ "aster": {
+  "Python": 155753,
+  "JavaScript": 11363,
+  "CSS": 10593,
+  "HTML": 3893,
+  "Makefile": 1990,
+  "Dockerfile": 572
+ },
+ "busy-euclid": {
+  "JavaScript": 71075,
+  "CSS": 51574,
+  "HTML": 2779
+ },
+ "blocad": {
+  "Python": 13459,
+  "JavaScript": 9104,
+  "CSS": 2330,
+  "HTML": 1751
+ },
+ "sandbox-workspace": {
+  "TypeScript": 104530,
+  "CSS": 5124,
+  "HTML": 1307,
+  "JavaScript": 308
+ },
+ "voiceboost-safari": {
+  "JavaScript": 47088,
+  "CSS": 21475,
+  "HTML": 17123,
+  "Shell": 8041,
+  "Swift": 3612
+ },
+ "pedometer-app": {
+  "Swift": 42990
+ },
+ "essenceprix": {
+  "Swift": 43061
+ },
+ "candidature-safe-local": {
+  "TypeScript": 341118,
+  "JavaScript": 4689,
+  "CSS": 1318,
+  "HTML": 729
+ },
+ "clarity-coach": {
+  "Swift": 134691,
+  "Shell": 1223
+ },
+ "autocash-ai": {
+  "TypeScript": 117876,
+  "CSS": 2604,
+  "JavaScript": 559
+ },
+ "auralis": {
+  "Swift": 193182,
+  "TypeScript": 23152,
+  "CSS": 14548,
+  "Rust": 4055,
+  "Shell": 651,
+  "JavaScript": 465
+ },
+ "suspensation-ram-liberator": {
+  "JavaScript": 56428,
+  "HTML": 14919,
+  "CSS": 9773
+ },
+ "stardea-voice-agent": {
+  "Python": 40579,
+  "HTML": 8924,
+  "Shell": 638,
+  "Dockerfile": 197
+ },
+ "site-ea-pharma": {
+  "HTML": 84021,
+  "CSS": 38549,
+  "JavaScript": 11731
+ },
+ "ambershift": {
+  "Swift": 781600,
+  "Shell": 5713,
+  "C": 319
+ },
+ "video-speed-safari": {
+  "JavaScript": 46144,
+  "HTML": 27292,
+  "CSS": 22339,
+  "Python": 8206,
+  "Shell": 3377
+ },
+ "cleanfeed-shield": {
+  "CSS": 7496,
+  "HTML": 5680
+ },
+ "dark-premium": {
+  "JavaScript": 17117,
+  "CSS": 6422,
+  "HTML": 2631
+ },
+ "sonicshield": {
+  "JavaScript": 24258,
+  "CSS": 5841,
+  "HTML": 3561
+ },
+ "oyla-landing": {
+  "JavaScript": 13374,
+  "CSS": 13166,
+  "HTML": 499
+ },
+ "shotforge": {
+  "Swift": 17979
+ },
+ "neonshift": {
+  "Swift": 20814
+ },
+ "ghoststrip": {
+  "Swift": 49729,
+  "Shell": 1728
+ },
+ "calcora": {
+  "Swift": 29122,
+  "Shell": 1172
+ },
+ "yt-chat-audio-booster": {
+  "JavaScript": 11783,
+  "CSS": 4400,
+  "HTML": 2745
+ },
+ "nocturne": {
+  "JavaScript": 48922,
+  "CSS": 14765,
+  "HTML": 10757
+ },
+ "nebula": {
+  "JavaScript": 115405,
+  "CSS": 51059,
+  "HTML": 33865
+ },
+ "volume-booster": {
+  "JavaScript": 60101,
+  "Python": 27376,
+  "CSS": 23944,
+  "HTML": 13955
+ },
+ "nova": {
+  "Swift": 595080,
+  "Shell": 9047
+ },
+ "radar": {
+  "Swift": 147723
+ },
+ "pomodor": {
+  "Swift": 464458,
+  "Shell": 4000
+ },
+ "manouelides-site-web": {
+  "HTML": 92642
+ },
+ "grok-adblock": {
+  "JavaScript": 64394,
+  "Python": 30779,
+  "HTML": 9543,
+  "CSS": 9429
+ },
+ "colis": {
+  "TypeScript": 325822,
+  "CSS": 5720,
+  "JavaScript": 3086
+ },
+ "calculatrice-claude": {
+  "Swift": 119005,
+  "Shell": 1940
+ },
+ "app-complete-2": {
+  "Swift": 803857,
+  "Shell": 8477
+ },
+ "aegisguard": {
+  "JavaScript": 85057,
+  "HTML": 22530,
+  "CSS": 12819
+ },
+ "pdf-modifier": {
+  "Python": 347408,
+  "JavaScript": 97392,
+  "CSS": 40586,
+  "Shell": 10648,
+  "HTML": 8687
+ },
+ "claude-portfolio": {
+  "Python": 220763
+ },
+ "tab-suspender": {
+  "JavaScript": 134302,
+  "HTML": 64129
+ },
+ "hfioafio.github.io": {
+  "HTML": 161612,
+  "JavaScript": 32386,
+  "CSS": 8679
+ },
+ "selfcontrol-macos": {
+  "Swift": 61638,
+  "Shell": 2084
+ },
+ "concurrent-spotlight": {
+  "Swift": 595080,
+  "Shell": 9047
+ },
+ "a": {
+  "HTML": 7021
+ }
+}
