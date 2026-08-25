@@ -10,6 +10,7 @@ import { fileURLToPath } from "node:url";
 
 import { flagships } from "./data/flagships.mjs";
 import { catalogue, categories } from "./data/catalogue.mjs";
+import { atelier } from "./data/atelier.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(ROOT, "docs");
@@ -84,6 +85,7 @@ function head({ title, desc, rel, og }) {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="${rel}style.css">
+<noscript><style>.rv{opacity:1;transform:none}</style></noscript>
 </head>
 <body>`;
 }
@@ -100,7 +102,7 @@ function nav(rel, here) {
     <nav class="nav__links">
       ${item(rel + "index.html#les-six", "Les six", "hide-sm")}
       ${item(rel + "index.html#catalogue", "Catalogue")}
-      ${item(rel + "index.html#principes", "Principes", "hide-sm")}
+      ${item(rel + "atelier/index.html", "Atelier", "hide-sm")}
       ${item(SITE.github, "GitHub", "is-gold")}
     </nav>
   </div>
@@ -127,6 +129,7 @@ function foot(rel) {
         [SITE.github, "GitHub"],
         ["https://hfioafio.github.io/Aria-Downloads/", "Télécharger Aria"],
         ["https://hfioafio.github.io/", "Outilo"],
+        [`${rel}atelier/index.html`, "L’atelier"],
         [`${rel}index.html#catalogue`, "Tout le catalogue"]
       ])}
     </div>
@@ -291,7 +294,7 @@ ${nav(rel, "home")}
             ${STATS.projects} projets : ${STATS.mac} applications macOS natives,
             ${STATS.ext} extensions de navigateur, ${STATS.ios} applications iOS,
             des outils web — et un modèle de langage écrit de zéro.
-            Local d’abord, sans télémétrie, sans compte à créer.
+            Local d’abord, sans pistage, sans compte à créer.
           </p>
           <div class="hero__actions">
             <a class="btn btn--solid" href="#les-six">Les six <span class="btn__arrow">→</span></a>
@@ -311,7 +314,7 @@ ${nav(rel, "home")}
         <div class="figure rv"><b>${STATS.projects}</b><span>dépôts avec du code, tous écrits ici</span></div>
         <div class="figure rv" data-delay="70"><b>${STATS.mo}<i>Mo</i></b><span>de code source, Swift en tête</span></div>
         <div class="figure rv" data-delay="140"><b>4</b><span>plateformes : macOS, iOS, Chrome, le web</span></div>
-        <div class="figure rv" data-delay="210"><b>0</b><span>point de télémétrie, dans aucun projet</span></div>
+        <div class="figure rv" data-delay="210"><b>0</b><span>dépendance tierce dans Nova et dans Vigil</span></div>
       </div>
     </div>
   </section>
@@ -465,6 +468,76 @@ ${foot(rel)}
 ${tail(rel)}`;
 }
 
+
+/* ── Page « Atelier » ────────────────────────────────────────────────── */
+
+function atelierPage() {
+  const rel = "../";
+  const sections = atelier.sections
+    .map(
+      (c) => `
+    <article class="chapter rv">
+      <p class="chapter__no">${c.no}</p>
+      <div>
+        <h3>${esc(c.title)}</h3>
+        <p>${esc(c.text)}</p>
+      </div>
+    </article>`
+    )
+    .join("");
+
+  const nums = atelier.numbers
+    .map(
+      ([a, b], i) =>
+        `<div class="figure rv" data-delay="${i * 70}"><b>${esc(a)}</b><span>${esc(b)}</span></div>`
+    )
+    .join("");
+
+  return `${head({
+    title: "L’atelier — la méthode | Kestrel",
+    desc: atelier.lede,
+    rel
+  })}
+${nav(rel, "atelier")}
+
+<main>
+  <section class="phero">
+    <div class="phero__glow" aria-hidden="true"
+         style="background:radial-gradient(ellipse 46% 52% at 50% 50%, rgba(198,166,100,.16), transparent 68%)"></div>
+    <div class="wrap">
+      <a class="backlink rv" href="${rel}index.html">← Accueil</a>
+      <p class="phero__kicker rv" data-delay="60" style="margin-top:1.8rem">La méthode</p>
+      <h1 class="phero__title rv" data-delay="80">${esc(atelier.title)}</h1>
+      <div class="rv" data-delay="140" style="margin-top:clamp(20px,2.6vw,32px)">
+        <p class="phero__claim">${esc(atelier.claim)}</p>
+        <p class="lede" style="max-width:64ch">${esc(atelier.lede)}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="figures" style="padding-top:0">
+    <div class="wrap"><div class="figures__grid">${nums}</div></div>
+  </section>
+
+  <section class="chapters">
+    <div class="wrap">${sections}</div>
+  </section>
+
+  <section class="pnext">
+    <div class="wrap pnext__row">
+      <div>
+        <p class="mono">Et maintenant</p>
+        <p class="section-title" style="margin-top:.3rem">Les logiciels.</p>
+      </div>
+      <a class="btn" href="${rel}index.html#les-six">Voir les six <span class="btn__arrow">→</span></a>
+    </div>
+  </section>
+</main>
+
+${foot(rel)}
+${tail(rel)}`;
+}
+
 /* ── Écriture ────────────────────────────────────────────────────────── */
 
 const FAVICON = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
@@ -486,6 +559,8 @@ if (existsSync(OUT)) await rm(OUT, { recursive: true });
 await mkdir(OUT, { recursive: true });
 
 await writeFile(path.join(OUT, "index.html"), homePage());
+await mkdir(path.join(OUT, "atelier"), { recursive: true });
+await writeFile(path.join(OUT, "atelier", "index.html"), atelierPage());
 for (const [i, f] of flagships.entries()) {
   const dir = path.join(OUT, "p", f.slug);
   await mkdir(dir, { recursive: true });
@@ -502,7 +577,7 @@ if (existsSync(path.join(ROOT, "assets/og.png"))) {
 }
 
 // robots + sitemap
-const pages = ["", ...flagships.map((f) => `p/${f.slug}/`)];
+const pages = ["", "atelier/", ...flagships.map((f) => `p/${f.slug}/`)];
 await writeFile(
   path.join(OUT, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>
@@ -512,4 +587,4 @@ ${pages.map((p) => `  <url><loc>${SITE.url}${p}</loc></url>`).join("\n")}
 );
 await writeFile(path.join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE.url}sitemap.xml\n`);
 
-console.log(`✓ docs/ — ${1 + flagships.length} pages, ${STATS.projects} projets, ${STATS.mo} Mo de code indexé`);
+console.log(`✓ docs/ — ${2 + flagships.length} pages, ${STATS.projects} projets, ${STATS.mo} Mo de code indexé`);
