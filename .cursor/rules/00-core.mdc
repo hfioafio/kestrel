@@ -1,0 +1,13 @@
+---
+description: Règles Anthony — privacy, tests réels, passation multi-IA
+alwaysApply: true
+---
+
+# Ce projet
+
+1. Suivre `/Users/anthony_1/.agents/AGENTS.md` (déjà connu via User Rules — ne pas le relire en entier) puis `AGENTS.md` à la racine.
+2. Lire seulement l’état actuel + la dernière entrée de `work/PASSATION.md`. Mettre à jour en fin de session (date, heure, modèle, mode de pensée, fait, testé).
+3. Anthony n’est pas développeur : faire le travail, ne pas lui donner des commandes.
+4. Tester l’UI pour de vrai (navigateur / simulateur), pas seulement le terminal.
+5. Privacy locale sans ralentir. Pas de secrets dans le chat ni la passation.
+6. Ne jamais demander de changer de modèle ni de mode de pensée dans le même chat (ça casse le cache).
